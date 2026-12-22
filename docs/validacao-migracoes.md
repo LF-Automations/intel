@@ -1,4 +1,4 @@
-# Backup e validação de migrações (OPS-01.3)
+# Backup e validação de migrações
 
 Use Python e Git do ambiente habitual. Sem serviços externos ou dependências novas.
 Encerre investigações e outros escritores antes de validar. Os utilitários não
@@ -12,7 +12,7 @@ as cópias em diretório privado fora do repositório:
 ```bash
 umask 077
 DB="$(python3 -c 'from intel.db import default_db_path; print(default_db_path())')"
-DIR="$(mktemp -d "$HOME/Downloads/intel-backup.XXXXXX")"
+DIR="$(mktemp -d "$HOME/intel-backup.XXXXXX")"
 python3 scripts/backup_db.py --source "$DB" --output "$DIR/intel.db"
 ```
 

@@ -13,8 +13,8 @@ class ExportError(RuntimeError):
     pass
 
 
-ROOT_FILES = {"AGENTS.md", "PROGRESS.md", "README.md", ".gitignore"}
-SOURCE_DIRS = {"intel", "tests", "scripts", "docs", "fases"}
+ROOT_FILES = {"AGENTS.md", "CONTRIBUTING.md", "CHANGELOG.md", "README.md", ".gitignore"}
+SOURCE_DIRS = {"intel", "tests", "scripts", "docs"}
 EXTENSIONS = {".py", ".md", ".json"}
 MAX_SOURCE = 2 * 1024 * 1024
 MAX_OUTPUT = 512 * 1024

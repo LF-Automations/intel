@@ -5,7 +5,8 @@ INTEL is a Python command-line tool for investigating a market before building s
 For example, a team might complain about copying invoice rows every Friday. INTEL can flag that passage for review, preserve its source version, and help you investigate alternatives. Whether that team would pay for a solution remains an open question.
 
 **Python 3.12 · SQLite with FTS5 · Linux · MIT**
-The CLI and most technical notes are in Brazilian Portuguese. [Guia em português](docs/guia.pt-BR.md)
+
+The CLI is in Brazilian Portuguese. [Guia em português](docs/guia.pt-BR.md)
 
 ## Try it offline
 
@@ -38,10 +39,13 @@ Preview a plan without authorizing network access. The JSON includes the propose
 python -m intel plan preview "Invoice reconciliation" --json
 ```
 
-To keep a research notebook, choose a new private directory. These example IDs assume a fresh database and the first investigation.
+Try a fresh database in a temporary directory. The example assumes the first investigation and runs in a subshell so your existing database setting stays intact.
 
 ```bash
-export INTEL_DB="$(mktemp -d)/research.db"
+(
+set -e
+work="$(mktemp -d)"
+export INTEL_DB="$work/research.db"
 python -m intel db init
 python -m intel inv add "Invoice reconciliation"
 python -m intel orchestrator create --investigation 1
@@ -51,11 +55,15 @@ python -m intel document add 1 --title "Synthetic workflow note" \
 python -m intel analyze 1
 python -m intel evidence show 1
 python -m intel evidence history 1
+echo "Example database saved in $work"
+)
 ```
 
-Creating a run stores tasks. It does not execute them. Use `python -m intel --help` to explore competitor comparisons, problem clusters, opportunity hypotheses and experiments. To keep long-term work, set `INTEL_DB` to a permanent path outside your checkout. Run `unset INTEL_DB` to return to the default location.
+Creating a run stores tasks. It does not execute them. Use `python -m intel --help` to explore competitor comparisons, problem clusters, opportunity hypotheses and experiments. To keep long-term work, set `INTEL_DB` to a permanent path outside your checkout.
 
 ## Storage and external services
+
+Each installation uses a local SQLite file. Running INTEL does not connect to the maintainer’s computer or share a central database.
 
 The default database is `$XDG_DATA_HOME/intel/intel.db`, falling back to `~/.local/share/intel/intel.db`. Opening an existing notebook can apply pending migrations. [Back up a database](docs/validacao-migracoes.md) before upgrading. Keep the database and WAL files private.
 

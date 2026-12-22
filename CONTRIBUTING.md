@@ -9,4 +9,10 @@ Use a Linux checkout, Git, Python 3.12 and SQLite with FTS5. Follow the [quick s
 
 Never attach keys, private database files, raw client notes or unredacted logs. For a sensitive issue, contact the maintainer privately before sharing details. If you use AI tools, inspect their proposed changes and verify behavior locally.
 
-The [Portuguese review protocol](docs/PROTOCOLO_REVISAO.md) covers optional patch checks and backup tooling.
+## Maintenance tools
+
+Run each script with `--help` for its arguments. Work from a clean Git checkout.
+
+- `scripts/exportar_contexto.py` writes selected committed text and AGENTS.md to a new file outside the checkout. Review the output before sharing it.
+- `scripts/validar_patch.py` tests a reviewed patch in a disposable worktree. It runs code with your permissions. Only use trusted patches.
+- [Backup and migration checks](docs/validacao-migracoes.md) explain how to validate a copy of an existing database.

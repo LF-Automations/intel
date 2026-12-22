@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "lf-intel"
-version = "0.1.0"
+version = "0.1.1"
 description = "Local-first market research CLI with source tracking and evidence review"
 readme = "README.md"
 requires-python = ">=3.12"

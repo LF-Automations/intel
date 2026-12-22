@@ -1,11 +1,13 @@
-# INTEL v0.1.0
+# Changelog
 
-First public source release of the local market research CLI. Start with `bash examples/demo.sh` from a Python 3.12 virtual environment in the project root.
+## 0.1.1
 
-- Preview research plans offline and save resumable collection tasks.
-- Import UTF-8 documents locally and trace candidate evidence to source versions.
-- Review evidence, compare competitors and record opportunities and experiments.
-- Use optional search and semantic providers with individual consent and local limits.
-- Run the planner benchmark and unit tests without provider credentials.
+- Consolidated development notes into practical guides for offline use, privacy and backups.
+- Documented all five optional providers and the data sent to each.
+- Updated the context exporter to accept the changelog and contribution guide.
+- Kept SQLite schema 20, the existing CLI commands and the offline workflow.
 
-The interface is in Brazilian Portuguese. SQLite schema version 20 includes FTS5 and WAL support. Back up existing notebooks before opening them. Tests simulate external services. Live provider availability depends on network access, account settings and service terms.
+## 0.1.0
+
+First public version. Includes research planning, resumable collection, document import,
+source tracking, evidence review, competitor comparisons and opportunity experiments.
