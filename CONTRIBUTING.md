@@ -1,0 +1,12 @@
+# Contributing to INTEL
+
+Use a Linux checkout, Git, Python 3.12 and SQLite with FTS5. Follow the [quick start](README.md). Run the tests with no API keys or personal database paths in the environment.
+
+1. Describe a reproducible problem using synthetic examples. Include the Python and SQLite versions and the exact command that triggered it.
+2. Keep each change focused. Add a regression test and mock all external providers. Preserve the consent, quota and review boundaries.
+3. Append migrations to [the ordered migration list](intel/migrations.py). Preserve existing entries. Test upgrades on disposable databases, including foreign keys and repeated startup.
+4. Run `python -m unittest discover -v`, `python -m intel plan benchmark`, `bash examples/demo.sh` and `git diff --check` before submitting a pull request.
+
+Never attach keys, private database files, raw client notes or unredacted logs. For a sensitive issue, contact the maintainer privately before sharing details. If you use AI tools, inspect their proposed changes and verify behavior locally.
+
+The [Portuguese review protocol](docs/PROTOCOLO_REVISAO.md) covers optional patch checks and backup tooling.

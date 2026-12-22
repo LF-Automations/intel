@@ -1,0 +1,1 @@
+Every Friday we manually copy invoice rows into a spreadsheet. This manual process is a pain point and wastes time. We already tried a connector, but duplicate invoices still need review.

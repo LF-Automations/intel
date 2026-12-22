@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lf-intel"
+version = "0.1.0"
+description = "Local-first market research CLI with source tracking and evidence review"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Luiz Felipe"}]
+dependencies = []
+
+[project.scripts]
+intel = "intel.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["intel", "intel.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"intel.planner" = ["quality_cases.json", "research_quality_cases.json"]

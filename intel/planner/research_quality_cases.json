@@ -1,0 +1,14 @@
+[
+  {"id": "veterinary_clinic_management", "brief": "Gestão de clínicas veterinárias", "language": "pt"},
+  {"id": "commercial_hvac_maintenance", "brief": "Manutenção de ar-condicionado comercial", "language": "pt"},
+  {"id": "reverse_electronics_logistics", "brief": "Logística reversa de eletrônicos", "language": "pt"},
+  {"id": "condominium_management_software", "brief": "Software para gestão de condomínios", "language": "pt"},
+  {"id": "cloud_cost_optimization", "brief": "Cloud cost optimization for SaaS startups", "language": "en"},
+  {"id": "developer_productivity", "brief": "Developer productivity and code review automation", "language": "en"},
+  {"id": "auto_repair_shop_management", "brief": "Digitalização de oficinas mecânicas", "language": "pt"},
+  {"id": "small_transport_fleets", "brief": "Gestão de pequenas transportadoras", "language": "pt"},
+  {"id": "accounting_office_automation", "brief": "Automação de escritórios de contabilidade", "language": "pt"},
+  {"id": "health_service_scheduling", "brief": "Agendamento e gestão de serviços de saúde", "language": "pt"},
+  {"id": "field_service_management", "brief": "Field service management software", "language": "en"},
+  {"id": "municipal_service_portals", "brief": "Digitalização de serviços municipais", "language": "pt"}
+]

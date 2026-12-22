@@ -1,0 +1,144 @@
+[
+  {
+    "id": "smb_operations_brazil",
+    "brief": "Problemas operacionais de pequenas empresas brasileiras",
+    "sources": [
+      "hn_algolia",
+      "github_issues",
+      "stackexchange"
+    ],
+    "expected_profile": "small_business_operations",
+    "expected_clusters": [
+      "billing_finance",
+      "inventory_orders",
+      "customer_channels",
+      "manual_workflows"
+    ],
+    "expected_quality_status": "ready"
+  },
+  {
+    "id": "smb_process_automation_brazil",
+    "brief": "Automação de processos em pequenas empresas brasileiras",
+    "sources": [
+      "hn_algolia",
+      "github_issues",
+      "stackexchange"
+    ],
+    "expected_profile": "small_business_operations",
+    "expected_clusters": [
+      "billing_finance",
+      "inventory_orders",
+      "customer_channels",
+      "manual_workflows"
+    ],
+    "expected_quality_status": "ready"
+  },
+  {
+    "id": "smb_operations_english",
+    "brief": "Small business operational problems",
+    "sources": [
+      "github_issues",
+      "stackexchange"
+    ],
+    "expected_profile": "small_business_operations",
+    "expected_clusters": [
+      "billing_finance",
+      "inventory_orders",
+      "customer_channels",
+      "manual_workflows"
+    ],
+    "expected_quality_status": "ready"
+  },
+  {
+    "id": "service_billing",
+    "brief": "Cobrança e faturamento para prestadores de serviços",
+    "sources": [
+      "github_issues",
+      "stackexchange"
+    ],
+    "expected_profile": "problem_specific",
+    "expected_clusters": [
+      "billing_finance"
+    ],
+    "expected_quality_status": "ready"
+  },
+  {
+    "id": "billing_and_customer_channels",
+    "brief": "Cobrança, faturamento e atendimento via WhatsApp para pequenos negócios",
+    "sources": [
+      "github_issues",
+      "stackexchange"
+    ],
+    "expected_profile": "problem_specific",
+    "expected_clusters": [
+      "billing_finance",
+      "customer_channels"
+    ],
+    "expected_quality_status": "ready"
+  },
+  {
+    "id": "inventory_retail",
+    "brief": "Controle de estoque no varejo",
+    "sources": [
+      "github_issues",
+      "stackexchange"
+    ],
+    "expected_profile": "problem_specific",
+    "expected_clusters": [
+      "inventory_orders"
+    ],
+    "expected_quality_status": "ready"
+  },
+  {
+    "id": "whatsapp_business_support",
+    "brief": "Integração WhatsApp Business para atendimento ao cliente",
+    "sources": [
+      "github_issues",
+      "stackexchange"
+    ],
+    "expected_profile": "problem_specific",
+    "expected_clusters": [
+      "customer_channels"
+    ],
+    "expected_quality_status": "ready"
+  },
+  {
+    "id": "aws_orphaned_resources",
+    "brief": "AWS orphaned EBS volumes e Elastic IPs abandonados",
+    "sources": [
+      "github_issues",
+      "stackexchange"
+    ],
+    "expected_profile": "problem_specific",
+    "expected_clusters": [
+      "cloud_resource_hygiene"
+    ],
+    "expected_quality_status": "ready"
+  },
+  {
+    "id": "unmapped_reverse_logistics_pt",
+    "brief": "Logística reversa municipal",
+    "sources": [
+      "github_issues",
+      "stackexchange"
+    ],
+    "expected_profile": "unmapped_topic",
+    "expected_clusters": [
+      "unmapped_topic"
+    ],
+    "expected_quality_status": "review"
+  },
+  {
+    "id": "unmapped_reverse_logistics_en",
+    "brief": "Municipal reverse logistics",
+    "sources": [
+      "github_issues",
+      "stackexchange"
+    ],
+    "expected_profile": "unmapped_topic",
+    "expected_clusters": [
+      "unmapped_topic"
+    ],
+    "expected_quality_status": "review"
+  }
+]
